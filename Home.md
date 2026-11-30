@@ -1,15 +1,15 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Python Hello World</span></h1><h2><span>Overview</span></h2><p><span>This repository contains a simple Python console application developed using Visual Studio Code.</span></p><p><span>The purpose of this repository is to establish a reusable foundation for Python application development, including:</span></p><ul><li><p><span>Python application structure</span></p></li><li><p><span>Development environment configuration</span></p></li><li><p><span>Virtual environments</span></p></li><li><p><span>Dependency management</span></p></li><li><p><span>Application execution and debugging</span></p></li><li><p><span>Git source control</span></p></li><li><p><span>Feature branches and pull requests</span></p></li></ul><h2><span>Repository Information</span></h2>
-Property | Value
--- | --
-Owner | sd-bauer
-Repository | python-hello-world
-Trunk branch | main
-Source control | GitHub
-Development environment | Visual Studio Code
-Programming language | Python 3
-Operating system | Windows
+| Property | Value |
+|-- | --|
+| Owner | sd-bauer |
+| Repository | python-hello-world |
+| Trunk branch | main |
+| Source control | GitHub |
+| Development environment | Visual Studio Code |
+| Programming language | Python 3 |
+| Operating system | Windows |
 
 <h3><span>Verify the Active Python Interpreter</span></h3><pre><code><span>python -c "import sys; print(sys.executable)"</span></code></pre><p><span>The output should reference the repository's </span><code><span>.venv</span></code><span> directory.</span></p><h3><span>Verify the Active Pip Installation</span></h3><pre><code><span>python -m pip --version</span></code></pre><p><span>The output should reference the repository's virtual environment.</span></p><h2><span>Future Enhancements</span></h2><ul><li><p><span>Introduce unit testing using pytest.</span></p></li><li><p><span>Introduce type hints and static type checking.</span></p></li><li><p><span>Configure linting and formatting using Ruff.</span></p></li><li><p><span>Introduce structured Python packages and modules.</span></p></li><li><p><span>Introduce application configuration management.</span></p></li><li><p><span>Introduce exception handling and logging.</span></p></li><li><p><span>Introduce </span><code><span>pyproject.toml</span></code><span>.</span></p></li><li><p><span>Configure GitHub Actions for continuous integration.</span></p></li><li><p><span>Configure branch protection rules.</span></p></li><li><p><span>Explore Python application packaging and distribution.</span></p></li></ul><h2><span>Additional Resources</span></h2><ul><li><p><a href="https://docs.python.org/3/"><span>Python Documentation</span></a></p></li><li><p><a href="https://docs.python.org/3/library/"><span>Python Standard Library</span></a></p></li><li><p><a href="https://code.visualstudio.com/docs/languages/python"><span>Python in Visual Studio Code</span></a></p></li><li><p><a href="https://docs.python.org/3/library/venv.html"><span>Python Virtual Environments</span></a></p></li><li><p><a href="https://pypi.org/"><span>Python Package Index</span></a></p></li><li><p><a href="https://pip.pypa.io/en/stable/"><span>Pip Documentation</span></a></p></li><li><p><a href="https://peps.python.org/pep-0008/"><span>PEP 8 — Python Style Guide</span></a></p></li><li><p><a href="https://git-scm.com/doc"><span>Git Documentation</span></a></p></li><li><p><a href="https://docs.github.com/"><span>GitHub Documentation</span></a></p></li></ul><!--EndFragment-->
 </body>
